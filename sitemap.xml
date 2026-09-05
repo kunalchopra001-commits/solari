@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.solaridubai.com/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-09-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.solaridubai.com/assets/og-image.jpg</image:loc>
@@ -14,5 +14,11 @@
       <image:title>Corporate desert experience in the UAE</image:title></image:image>
     <image:image><image:loc>https://www.solaridubai.com/assets/delegation-atrium.jpg</image:loc>
       <image:title>Business immersion delegation in Dubai</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.solaridubai.com/welcome</loc>
+    <lastmod>2026-09-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

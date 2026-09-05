@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Solari Events &amp; Travels — Dubai</title>
+<meta name="description" content="Corporate events and business tourism in Dubai. Conferences, business immersions, galas, desert experiences, VIP travel and 24/7 concierge across the UAE.">
+<link rel="canonical" href="https://www.solaridubai.com/welcome">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#000000">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Solari Events &amp; Travels">
+<meta property="og:url" content="https://www.solaridubai.com/welcome">
+<meta property="og:title" content="Solari Events &amp; Travels — Dubai">
+<meta property="og:description" content="Corporate events and business tourism in Dubai.">
+<meta property="og:image" content="https://www.solaridubai.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="../assets/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="../assets/icon-256.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../assets/wg-plate.jpg">
+<link rel="preload" as="image" href="../assets/mark.png">
+<link rel="preload" as="image" href="../assets/solari-lockup.png">
+
+<style>
+:root{
+  --teal:#12514C; --teal-dp:#0A3A36; --teal-soft:rgba(18,81,76,.62);
+  --gold:#C9A063; --gold-dk:#B4884F; --gold-lt:#E0C08C;
+  --champ:#F6EBD8; --cream:#FBF6EE;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0; background:#000; color:var(--teal);
+  font-family:'Jost',system-ui,-apple-system,sans-serif; font-weight:300;
+  overflow:hidden; -webkit-font-smoothing:antialiased;
+  overscroll-behavior:none; touch-action:none;
+}
+img{display:block; max-width:100%; height:auto}
+button{font:inherit; color:inherit}
+a{color:inherit}
+.vh{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+.stage{position:fixed; inset:0; overflow:hidden; background:var(--champ)}
+
+/* the deck's own backdrop, drifting almost imperceptibly */
+#plate{
+  position:absolute; inset:-4%; background:url("../assets/wg-plate.jpg") center/cover no-repeat;
+  animation:drift 46s ease-in-out infinite alternate; will-change:transform;
+}
+@keyframes drift{
+  from{transform:scale(1.03) translate3d(0,0,0)}
+  to{transform:scale(1.08) translate3d(-1.4%,-1%,0)}
+}
+
+/* palm gobo shadows — the deck's signature texture */
+.palm{
+  position:absolute; pointer-events:none; background-repeat:no-repeat;
+  background-size:contain; will-change:transform;
+}
+#palmA{
+  top:-10%; left:-12%; width:min(82vw,980px); height:min(56vw,674px); opacity:.92;
+  background-image:url("../assets/wg-palm.png");
+  animation:swayA 15s ease-in-out infinite alternate;
+}
+#palmB{
+  top:-8%; right:-16%; width:min(66vw,790px); height:min(47vw,566px); opacity:.5;
+  transform:scaleX(-1); background-image:url("../assets/wg-palm2.png");
+  animation:swayB 21s ease-in-out infinite alternate;
+}
+@keyframes swayA{
+  from{transform:rotate(-1.1deg) translate3d(0,0,0) scale(1)}
+  to{transform:rotate(1.3deg) translate3d(1.6%,1.1%,0) scale(1.035)}
+}
+@keyframes swayB{
+  from{transform:scaleX(-1) rotate(1deg) translate3d(0,0,0)}
+  to{transform:scaleX(-1) rotate(-1.2deg) translate3d(1.3%,1.4%,0)}
+}
+
+/* soft god rays raking from the upper left */
+#rays{
+  position:absolute; inset:-30%; pointer-events:none; opacity:.30;
+  background:repeating-linear-gradient(114deg,
+    rgba(255,250,234,0) 0 62px, rgba(255,250,234,.42) 62px 96px, rgba(255,250,234,0) 96px 240px);
+  -webkit-mask-image:radial-gradient(58% 48% at 18% 2%, #000 0%, transparent 70%);
+  mask-image:radial-gradient(58% 48% at 18% 2%, #000 0%, transparent 70%);
+  animation:rayBreathe 17s ease-in-out infinite alternate;
+}
+@keyframes rayBreathe{from{opacity:.18; transform:translate3d(0,0,0)}to{opacity:.38; transform:translate3d(2%,1%,0)}}
+
+#sand{position:absolute; inset:0; width:100%; height:100%; display:block; z-index:2}
+
+/* a light scrim so the footer row holds on champagne */
+.scrim{
+  position:absolute; left:0; right:0; bottom:0; height:26%; z-index:3; pointer-events:none;
+  background:linear-gradient(180deg,transparent,rgba(255,250,240,.42) 55%,rgba(255,250,240,.72));
+}
+.grain{
+  position:fixed; inset:-120px; z-index:8; pointer-events:none; opacity:.30; mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E");
+  animation:grainShift 7s steps(6) infinite;
+}
+@keyframes grainShift{
+  0%{transform:translate(0,0)}20%{transform:translate(-12px,7px)}40%{transform:translate(8px,-11px)}
+  60%{transform:translate(-7px,-5px)}80%{transform:translate(11px,9px)}100%{transform:translate(0,0)}
+}
+
+/* ---------- intro ---------- */
+#curtain{position:fixed; inset:0; z-index:20; background:#000; pointer-events:none}
+#swirlWrap{position:fixed; z-index:21; top:30px; right:38px; width:min(20vw,260px); height:min(20vw,260px); opacity:0; will-change:transform}
+#swirlSpin{width:100%; height:100%; animation:spin 42s linear infinite}
+#swirlSpin img{width:100%; height:100%; filter:drop-shadow(0 3px 16px rgba(120,86,40,.3))}
+@keyframes spin{to{transform:rotate(360deg)}}
+#skip{
+  position:fixed; z-index:22; right:28px; bottom:26px; background:none; border:0; cursor:pointer;
+  font-size:.6rem; letter-spacing:.32em; text-transform:uppercase; color:rgba(251,246,238,.5);
+  padding:.7rem .2rem; transition:color .3s, opacity .5s;
+}
+#skip:hover{color:var(--gold-lt)}
+
+/* ---------- UI ---------- */
+.ui{position:fixed; z-index:10; opacity:0; transform:translateY(9px); transition:opacity 1.1s var(--ease), transform 1.1s var(--ease)}
+.ui.in{opacity:1; transform:none}
+#wordmark{top:30px; left:34px; width:min(31vw,224px)}
+#wordmark img{filter:drop-shadow(0 2px 14px rgba(255,250,238,.85))}
+
+#hint{
+  left:50%; top:40%; transform:translate(-50%,9px); text-align:center;
+  font-size:.6rem; letter-spacing:.34em; text-transform:uppercase; font-weight:400;
+  color:rgba(18,81,76,.45); pointer-events:none; white-space:nowrap;
+}
+#hint.in{transform:translate(-50%,0)}
+#hint b{display:block; width:28px; height:1px; background:rgba(201,160,99,.7); margin:.85rem auto 0;
+  animation:pulseLine 2.6s ease-in-out infinite}
+@keyframes pulseLine{0%,100%{transform:scaleX(.3);opacity:.35}50%{transform:scaleX(1);opacity:.95}}
+#hint.gone{opacity:0!important; transition:opacity .7s}
+
+.bar{
+  left:0; right:0; bottom:0; display:grid; align-items:end; gap:1rem;
+  grid-template-columns:1fr auto 1fr; padding:0 clamp(1rem,3vw,2.1rem) clamp(1.1rem,2.4vw,1.8rem);
+}
+#socials{display:flex; align-items:center; gap:clamp(.9rem,2.4vw,1.9rem); justify-self:center; flex-wrap:wrap; justify-content:center}
+#socials a{
+  display:inline-flex; align-items:center; gap:.45rem; text-decoration:none; color:var(--teal);
+  font-size:.73rem; letter-spacing:.12em; padding:.35rem .1rem; position:relative;
+  transition:color .35s var(--ease), transform .35s var(--ease);
+}
+#socials a::after{content:""; position:absolute; left:0; right:100%; bottom:.1rem; height:1px;
+  background:var(--gold-dk); transition:right .4s var(--ease)}
+#socials a:hover{color:var(--gold-dk); transform:translateY(-2px)}
+#socials a:hover::after{right:0}
+#socials svg{width:15px; height:15px; fill:currentColor; flex:none}
+
+.left{justify-self:start; display:flex; flex-direction:column; gap:.5rem; align-items:flex-start}
+.right{justify-self:end}
+#lang{
+  display:inline-flex; align-items:center; border-radius:100px; overflow:hidden; cursor:pointer;
+  background:rgba(255,252,246,.6); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+  box-shadow:inset 0 0 0 1px rgba(18,81,76,.2);
+}
+#lang span{
+  padding:.5rem .82rem; font-size:.63rem; letter-spacing:.18em; color:var(--teal-soft);
+  transition:background .4s var(--ease), color .4s var(--ease);
+}
+#lang span.on{background:var(--teal); color:var(--cream)}
+#fullsite{
+  font-size:.57rem; letter-spacing:.24em; text-transform:uppercase; color:rgba(18,81,76,.5);
+  text-decoration:none; padding-left:.2rem; transition:color .35s;
+}
+#fullsite:hover{color:var(--gold-dk)}
+.cta{
+  display:inline-flex; align-items:center; gap:.55rem; cursor:pointer; border:0;
+  padding:.92rem 1.7rem; border-radius:100px; background:linear-gradient(115deg,var(--gold-dk),var(--gold-lt));
+  color:#2B1C07; font-size:.67rem; font-weight:500; letter-spacing:.2em; text-transform:uppercase;
+  box-shadow:0 8px 26px rgba(150,110,58,.26); transition:transform .4s var(--ease), box-shadow .4s var(--ease);
+}
+.cta:hover{transform:translateY(-3px); box-shadow:0 14px 34px rgba(150,110,58,.34)}
+.cta:focus-visible,#lang:focus-visible,#socials a:focus-visible,#fullsite:focus-visible{outline:2px solid var(--teal); outline-offset:4px}
+
+@media (max-width:720px){
+  #wordmark{top:18px; left:18px; width:min(46vw,176px)}
+  #swirlWrap{top:16px; right:14px; width:min(38vw,168px); height:min(38vw,168px)}
+  #palmA{width:120vw; height:82vw; left:-24%}
+  #palmB{width:96vw; height:68vw; right:-30%}
+  .bar{grid-template-columns:1fr 1fr; gap:.9rem 1rem; padding-bottom:1.1rem}
+  #socials{grid-column:1 / -1; order:-1; gap:.7rem 1.1rem; margin-bottom:.3rem}
+  #socials a{font-size:.68rem}
+  .cta{padding:.85rem 1.25rem; font-size:.62rem; letter-spacing:.15em}
+  #hint{font-size:.56rem; letter-spacing:.26em}
+  #fullsite{font-size:.53rem}
+  .scrim{height:34%}
+}
+
+/* ---------- contact overlay ---------- */
+#sheet{
+  position:fixed; inset:0; z-index:30; display:grid; place-items:center; padding:1.1rem;
+  background:rgba(20,52,50,.5); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+  opacity:0; visibility:hidden; transition:opacity .45s var(--ease), visibility .45s;
+}
+#sheet.open{opacity:1; visibility:visible}
+#sheet,.sheet__box{touch-action:pan-y}
+.sheet__box{
+  width:min(480px,100%); max-height:92svh; overflow-y:auto; color:var(--teal);
+  border-radius:22px; padding:clamp(1.5rem,4vw,2.3rem); position:relative;
+  background:linear-gradient(150deg,#FDF7EC,#F5E9D5 60%,#EFE3D2);
+  box-shadow:0 40px 90px rgba(40,26,8,.4), inset 0 0 0 1px rgba(255,255,255,.6);
+  transform:translateY(22px) scale(.98); transition:transform .5s var(--ease);
+}
+#sheet.open .sheet__box{transform:none}
+.sheet__box h2{font-weight:300; font-size:1.9rem; margin:0 0 .3rem; line-height:1.15; letter-spacing:.03em}
+.sheet__box p.sub{margin:0 0 1.5rem; font-size:.89rem; color:var(--teal-soft)}
+#sheetClose{
+  position:absolute; top:.85rem; right:.85rem; width:38px; height:38px; border-radius:50%; border:0;
+  background:rgba(18,81,76,.07); cursor:pointer; display:grid; place-items:center; transition:.35s var(--ease);
+}
+#sheetClose:hover{background:var(--teal); color:var(--cream); transform:rotate(90deg)}
+.f{margin-bottom:.85rem}
+.f label{display:block; font-size:.57rem; letter-spacing:.22em; text-transform:uppercase; color:rgba(18,81,76,.5); margin-bottom:.4rem; font-weight:400}
+.f input,.f textarea{
+  width:100%; padding:.82rem .95rem; border-radius:10px; font:inherit; font-size:.94rem;
+  background:rgba(255,255,255,.55); color:var(--teal); border:1px solid rgba(18,81,76,.15);
+  transition:border-color .3s, box-shadow .3s, background .3s;
+}
+.f textarea{min-height:96px; resize:vertical}
+.f input:focus,.f textarea:focus{outline:none; background:#fff; border-color:var(--gold); box-shadow:0 0 0 3px rgba(201,160,99,.22)}
+.f.bad input,.f.bad textarea{border-color:#c96b5f}
+.hp{position:absolute!important; left:-9999px; width:1px; height:1px; overflow:hidden}
+.cta.wide{width:100%; justify-content:center; margin-top:.4rem}
+#sheetStatus{margin-top:.9rem; padding:.8rem 1rem; border-radius:10px; font-size:.86rem; display:none}
+#sheetStatus.ok{display:block; background:rgba(18,81,76,.1); color:var(--teal)}
+#sheetStatus.no{display:block; background:#fbe8e4; color:#8e3f34}
+.orwa{margin:1rem 0 0; font-size:.78rem; color:var(--teal-soft); text-align:center}
+.orwa a{color:var(--gold-dk)}
+
+@media (prefers-reduced-motion:reduce){
+  .grain,#swirlSpin,#hint b,#plate,.palm,#rays{animation:none!important}
+  .ui{transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="vh">
+  <h1>Solari Events &amp; Travels — corporate events and business tourism in Dubai</h1>
+  <p>Solari is a Dubai-based company specialising in corporate events, business tourism and hospitality services across the United Arab Emirates. One team from brief to final transfer: conferences and exhibitions, business immersions and delegation programmes, product launches, charity galas and desert experiences, alongside VIP arrivals, private cars, yachts, helicopter tours and 24/7 concierge in English, Portuguese and Arabic.</p>
+  <p>Contact Solari on +971 52 997 4496 or visit the <a href="../index.html">full company profile</a>.</p>
+</div>
+
+<div class="stage">
+  <div id="plate" aria-hidden="true"></div>
+  <div id="rays" aria-hidden="true"></div>
+  <div class="palm" id="palmA" aria-hidden="true"></div>
+  <div class="palm" id="palmB" aria-hidden="true"></div>
+  <canvas id="sand" aria-hidden="true"></canvas>
+  <div class="scrim" aria-hidden="true"></div>
+</div>
+<div class="grain" aria-hidden="true"></div>
+
+<div id="curtain" aria-hidden="true"></div>
+<div id="swirlWrap" aria-hidden="true"><div id="swirlSpin"><img src="../assets/mark.png" alt="" width="256" height="256"></div></div>
+<button id="skip" type="button">Skip</button>
+
+<div class="ui" id="wordmark">
+  <a href="../index.html" aria-label="Solari Events and Travels — full site">
+    <img src="../assets/solari-lockup.png" alt="Solari Events &amp; Travels" width="1000" height="230">
+  </a>
+</div>
+
+<p class="ui" id="hint" aria-hidden="true"><span id="hintText">Move your cursor over the sand</span><b></b></p>
+
+<div class="ui bar" id="bar">
+  <div class="left">
+    <div id="lang" role="group" aria-label="Language">
+      <span class="on" data-lang="en" role="button" tabindex="0">EN</span><span data-lang="pt" role="button" tabindex="0">PT</span>
+    </div>
+    <a id="fullsite" href="../index.html">Full site</a>
+  </div>
+
+  <nav id="socials" aria-label="Solari on social media">
+    <a href="https://www.instagram.com/solaridubai/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.22 1 .48 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c0 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2 0-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c0-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2a6.6 6.6 0 1 0 0 13.2 6.6 6.6 0 0 0 0-13.2zm0 10.9a4.3 4.3 0 1 1 0-8.6 4.3 4.3 0 0 1 0 8.6zm8.4-11.1a1.55 1.55 0 1 1-3.1 0 1.55 1.55 0 0 1 3.1 0z"/></svg>
+      @solaridubai</a>
+    <a href="https://www.instagram.com/artvillagedesign/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.22 1 .48 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c0 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2 0-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c0-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2a6.6 6.6 0 1 0 0 13.2 6.6 6.6 0 0 0 0-13.2zm0 10.9a4.3 4.3 0 1 1 0-8.6 4.3 4.3 0 0 1 0 8.6zm8.4-11.1a1.55 1.55 0 1 1-3.1 0 1.55 1.55 0 0 1 3.1 0z"/></svg>
+      @artvillagedesign</a>
+    <a href="https://www.instagram.com/brasilemdubai/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.22 1 .48 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c0 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2 0-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c0-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2a6.6 6.6 0 1 0 0 13.2 6.6 6.6 0 0 0 0-13.2zm0 10.9a4.3 4.3 0 1 1 0-8.6 4.3 4.3 0 0 1 0 8.6zm8.4-11.1a1.55 1.55 0 1 1-3.1 0 1.55 1.55 0 0 1 3.1 0z"/></svg>
+      @brasilemdubai</a>
+    <a id="waLink" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5 0-.2 0-.4-.1-.5l-1-2.3c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.5.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>
+      WhatsApp</a>
+  </nav>
+
+  <div class="right">
+    <button class="cta" id="openSheet" type="button">Get in touch</button>
+  </div>
+</div>
+
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+  <div class="sheet__box">
+    <button id="sheetClose" type="button" aria-label="Close">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <h2 id="sheetTitle">Get in touch</h2>
+    <p class="sub" id="sheetSub">Tell us what you are planning in Dubai. We reply within one business day.</p>
+    <form id="sheetForm" novalidate>
+      <div class="f"><label for="s-name" id="l-name">Name</label><input id="s-name" name="name" type="text" required autocomplete="name"></div>
+      <div class="f"><label for="s-email" id="l-email">Email</label><input id="s-email" name="email" type="email" required autocomplete="email"></div>
+      <div class="f"><label for="s-phone" id="l-phone">Phone / WhatsApp</label><input id="s-phone" name="phone" type="tel" required autocomplete="tel"></div>
+      <div class="f"><label for="s-msg" id="l-msg">Message</label><textarea id="s-msg" name="message" required></textarea></div>
+      <input type="text" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="cta wide" type="submit" id="sendBtn">Send</button>
+      <div id="sheetStatus" role="status" aria-live="polite"></div>
+      <p class="orwa" id="orwa">or <a href="#" target="_blank" rel="noopener">message us on WhatsApp</a></p>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TravelAgency",
+"name":"Solari Events & Travels","url":"https://www.solaridubai.com/",
+"logo":"https://www.solaridubai.com/assets/solari-logo.png",
+"description":"Dubai-based company specialising in corporate events, business tourism and hospitality services across the UAE.",
+"telephone":"+971529974496","address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},
+"areaServed":{"@type":"Country","name":"United Arab Emirates"},
+"knowsLanguage":["en","pt","ar"],
+"sameAs":["https://www.instagram.com/solaridubai/","https://www.instagram.com/artvillagedesign/","https://www.instagram.com/brasilemdubai/"]}
+</script>
+
+<script>
+/* ============================================================
+   SOLARI — landing page
+   Paste your Web3Forms access key below (free, from web3forms.com).
+   Until then the form opens a pre-filled WhatsApp message instead.
+   ============================================================ */
+const SOLARI = {
+  accessKey : "REPLACE_WITH_YOUR_ACCESS_KEY",
+  endpoint  : "https://api.web3forms.com/submit",
+  whatsapp  : "971529974496"
+};
+
+(function () {
+"use strict";
+const $ = s => document.querySelector(s);
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const touchOnly = matchMedia("(hover: none)").matches;
+
+const COPY = {
+  en: {
+    hint: touchOnly ? "Trace the sand with your finger" : "Move your cursor over the sand",
+    getInTouch: "Get in touch", send: "Send", sending: "Sending…", skip: "Skip", fullsite: "Full site",
+    name: "Name", email: "Email", phone: "Phone / WhatsApp", message: "Message",
+    sheetTitle: "Get in touch",
+    sheetSub: "Tell us what you are planning in Dubai. We reply within one business day.",
+    orwa: "message us on WhatsApp", orwaPre: "or ",
+    ok: "Thank you — your message is with the Solari team.",
+    bad: "Please complete every field.",
+    fail: "That did not send. Please use WhatsApp or call +971 52 997 4496.",
+    waFallback: "Opening WhatsApp with your details.",
+    waGreeting: "Hello Solari — I would like to enquire about an event or a visit to Dubai.",
+    messages: [
+      ["Welcome to Solari", "Corporate events and business tourism in Dubai"],
+      ["One team, one brief", "From the conference to the final transfer"],
+      ["Immersions that open doors", "Free-zone visits, boardrooms, the right introductions"],
+      ["Arrivals worth remembering", "Private cars, yachts and helicopter tours"],
+      ["Galas, launches, desert dinners", "Produced across all seven Emirates"],
+      ["Concierge around the clock", "In English, Portuguese and Arabic"]
+    ]
+  },
+  pt: {
+    hint: touchOnly ? "Deslize o dedo pela areia" : "Passe o cursor sobre a areia",
+    getInTouch: "Fale conosco", send: "Enviar", sending: "Enviando…", skip: "Pular", fullsite: "Site completo",
+    name: "Nome", email: "E-mail", phone: "Telefone / WhatsApp", message: "Mensagem",
+    sheetTitle: "Fale conosco",
+    sheetSub: "Conte o que você está planejando em Dubai. Respondemos em um dia útil.",
+    orwa: "fale conosco pelo WhatsApp", orwaPre: "ou ",
+    ok: "Obrigado — sua mensagem chegou à equipe Solari.",
+    bad: "Por favor, preencha todos os campos.",
+    fail: "Não foi possível enviar. Use o WhatsApp ou ligue para +971 52 997 4496.",
+    waFallback: "Abrindo o WhatsApp com os seus dados.",
+    waGreeting: "Olá Solari — gostaria de saber mais sobre eventos e viagens a Dubai.",
+    messages: [
+      ["Bem-vindo à Solari", "Eventos corporativos e turismo de negócios em Dubai"],
+      ["Um time, um só briefing", "Da conferência ao último traslado"],
+      ["Imersões que abrem portas", "Visitas a free zones, reuniões e as pessoas certas"],
+      ["Chegadas memoráveis", "Carros privativos, iates e passeios de helicóptero"],
+      ["Galas, lançamentos, jantares no deserto", "Produzidos nos sete Emirados"],
+      ["Concierge 24 horas", "Em português, inglês e árabe"]
+    ]
+  }
+};
+let lang = (localStorage.getItem("solari-lang") === "pt") ? "pt" : "en";
+const T = () => COPY[lang];
+
+/* ---------------- canvas ---------------- */
+const sandC = $("#sand");
+const sctx = sandC.getContext("2d");
+let W = 0, H = 0, DPR = 1;
+
+const txt = document.createElement("canvas"); const tx = txt.getContext("2d");
+const msk = document.createElement("canvas"); const mx = msk.getContext("2d");
+const sampT = document.createElement("canvas"); sampT.width = 96; sampT.height = 40;
+const sampM = document.createElement("canvas"); sampM.width = 96; sampM.height = 40;
+const stx = sampT.getContext("2d", { willReadFrequently: true });
+const smx = sampM.getContext("2d", { willReadFrequently: true });
+
+function resize() {
+  DPR = Math.min(window.devicePixelRatio || 1, 2);
+  W = innerWidth; H = innerHeight;
+  [sandC, txt, msk].forEach(c => { c.width = Math.round(W * DPR); c.height = Math.round(H * DPR); });
+  sandC.style.width = W + "px"; sandC.style.height = H + "px";
+  [sctx, tx, mx].forEach(c => c.setTransform(DPR, 0, 0, DPR, 0, 0));
+  renderMessage();
+}
+
+/* ---------------- the message, pressed into the satin ---------------- */
+let msgOrder = [], msgPtr = 0, current = 0, inkIdx = [], phase = "idle", holdUntil = 0;
+
+function shuffleRest() {
+  const rest = COPY.en.messages.map((_, i) => i).slice(1);
+  for (let i = rest.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [rest[i], rest[j]] = [rest[j], rest[i]];
+  }
+  msgOrder = rest; msgPtr = 0;
+}
+shuffleRest();
+
+/* Aref Ruqaa — Latin letterforms with an Arabian calligraphic feel.
+   To try another, change the family here and in the <link> in <head>.
+   Good alternates: Mirza, Rakkas, Lalezar, Marhey, Amiri. */
+const DISPLAY = "'Aref Ruqaa', Amiri, 'Palatino Linotype', Georgia, serif";
+function setFont(ctx, i, size) {
+  ctx.font = (i === 0 ? "700 " : "400 ") + size + "px " + DISPLAY;
+  try { ctx.letterSpacing = (i === 0 ? "0.07em" : "0.02em"); } catch (e) {}
+}
+
+function renderMessage() {
+  const lines = T().messages[current];
+  tx.clearRect(0, 0, W, H);
+
+  const top = H * 0.32;
+  const avail = H - top - H * 0.22;
+  const cy = top + avail / 2;
+  let size = Math.min(W * 0.044, H * 0.068, 46);
+  if (W < 620) size = Math.min(W * 0.056, 24);
+
+  const wrapped = [];
+  lines.forEach((ln, i) => {
+    const s = i === 0 ? ln.toUpperCase() : ln;
+    const fs = i === 0 ? size : size * 0.62;
+    setFont(tx, i, fs);
+    const maxW = W * (W < 620 ? 0.86 : 0.80);
+    if (tx.measureText(s).width <= maxW) { wrapped.push({ s, i }); return; }
+    const words = s.split(" ");
+    let cur = "";
+    words.forEach(w => {
+      const test = cur ? cur + " " + w : w;
+      if (tx.measureText(test).width > maxW && cur) { wrapped.push({ s: cur, i }); cur = w; }
+      else cur = test;
+    });
+    if (cur) wrapped.push({ s: cur, i });
+  });
+
+  tx.textAlign = "center";
+  tx.textBaseline = "middle";
+  const lh = size * 1.42;
+  let y = cy - ((wrapped.length - 1) * lh) / 2;
+
+  wrapped.forEach(o => {
+    const fs = o.i === 0 ? size : size * 0.62;
+    setFont(tx, o.i, fs);
+    const d = Math.max(1.4, fs * 0.05);
+    // shadowed upper-left wall of the groove
+    tx.fillStyle = "rgba(110,80,40,.5)";
+    tx.fillText(o.s, W / 2 - d, y - d);
+    // lower-right wall catching the sun
+    tx.fillStyle = "rgba(255,253,247,1)";
+    tx.fillText(o.s, W / 2 + d, y + d);
+    // the type itself, in the deck's deep teal
+    tx.fillStyle = o.i === 0 ? "rgba(13,66,62,1)" : "rgba(15,72,68,.88)";
+    tx.fillText(o.s, W / 2, y);
+    y += o.i === 0 ? lh : lh * 0.86;
+  });
+  try { tx.letterSpacing = "0px"; } catch (e) {}
+
+  stx.clearRect(0, 0, 96, 40);
+  stx.drawImage(txt, 0, 0, 96, 40);
+  const d = stx.getImageData(0, 0, 96, 40).data;
+  inkIdx = [];
+  for (let i = 3; i < d.length; i += 4) if (d[i] > 55) inkIdx.push(i);
+}
+
+function coverage() {
+  if (!inkIdx.length) return 0;
+  smx.clearRect(0, 0, 96, 40);
+  smx.drawImage(msk, 0, 0, 96, 40);
+  const d = smx.getImageData(0, 0, 96, 40).data;
+  let n = 0;
+  for (let k = 0; k < inkIdx.length; k++) if (d[inkIdx[k]] > 70) n++;
+  return n / inkIdx.length;
+}
+
+/* ---------------- the reveal brush ---------------- */
+let lastX = null, lastY = null, lastMove = 0, autoTimer = null, sweeping = false;
+
+function brush(x, y) {
+  const r = Math.min(W, H) * (touchOnly ? 0.13 : 0.105);
+  const g = mx.createRadialGradient(x, y, 0, x, y, r);
+  g.addColorStop(0, "rgba(255,255,255,.55)");
+  g.addColorStop(.55, "rgba(255,255,255,.26)");
+  g.addColorStop(1, "rgba(255,255,255,0)");
+  mx.fillStyle = g;
+  mx.beginPath(); mx.arc(x, y, r, 0, 6.2832); mx.fill();
+}
+function stroke(x, y) {
+  if (lastX !== null) {
+    const dx = x - lastX, dy = y - lastY;
+    const steps = Math.min(14, Math.ceil(Math.hypot(dx, dy) / 18));
+    for (let i = 1; i <= steps; i++) brush(lastX + dx * i / steps, lastY + dy * i / steps);
+  }
+  brush(x, y);
+  lastX = x; lastY = y;
+}
+function onPointer(e) {
+  if (!started) return;
+  lastMove = performance.now();
+  if (autoTimer) { clearTimeout(autoTimer); autoTimer = null; }
+  sweeping = false;
+  hideHint();
+  stroke(e.clientX, e.clientY);
+}
+addEventListener("pointermove", onPointer, { passive: true });
+addEventListener("pointerdown", onPointer, { passive: true });
+addEventListener("pointerleave", () => { lastX = lastY = null; });
+
+function autoSweep() {
+  if (sweeping) return;
+  sweeping = true;
+  hideHint();
+  const top = H * 0.32;
+  const cy = top + (H - top - H * 0.22) / 2;
+  const x0 = W * 0.08, x1 = W * 0.92, t0 = performance.now(), dur = 2600;
+  lastX = lastY = null;
+  (function step() {
+    if (!sweeping) return;
+    const p = Math.min(1, (performance.now() - t0) / dur);
+    const e = p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+    stroke(x0 + (x1 - x0) * e, cy + Math.sin(e * Math.PI * 2.1) * H * 0.05);
+    if (p < 1) requestAnimationFrame(step); else { sweeping = false; lastX = lastY = null; }
+  })();
+}
+function armAutoSweep(delay) {
+  if (autoTimer) clearTimeout(autoTimer);
+  autoTimer = setTimeout(() => {
+    if (performance.now() - lastMove > delay - 120) autoSweep();
+  }, delay);
+}
+
+/* ---------------- loop ---------------- */
+let started = false, frame = 0;
+function loop(t) {
+  requestAnimationFrame(loop);
+  if (!started) return;
+
+  const decay = phase === "retiring" ? 0.030 : 0.0092;
+  mx.globalCompositeOperation = "destination-out";
+  mx.fillStyle = "rgba(0,0,0," + decay + ")";
+  mx.fillRect(0, 0, W, H);
+  mx.globalCompositeOperation = "source-over";
+
+  sctx.clearRect(0, 0, W, H);
+  sctx.drawImage(txt, 0, 0, W, H);
+  sctx.globalCompositeOperation = "destination-in";
+  sctx.drawImage(msk, 0, 0, W, H);
+  sctx.globalCompositeOperation = "source-over";
+
+  if (++frame % 10 === 0) {
+    const c = coverage();
+    if (phase === "idle" && c > 0.38) { phase = "held"; holdUntil = t + 3000; }
+    else if (phase === "held" && t > holdUntil) phase = "retiring";
+    else if (phase === "retiring" && c < 0.02) {
+      current = msgOrder[msgPtr++];
+      if (msgPtr >= msgOrder.length) shuffleRest();
+      renderMessage();
+      mx.clearRect(0, 0, W, H);
+      phase = "idle";
+      armAutoSweep(touchOnly ? 2600 : 4200);
+    }
+  }
+}
+
+/* ---------------- intro ---------------- */
+const curtain = $("#curtain"), wrap = $("#swirlWrap"), skip = $("#skip");
+const seen = sessionStorage.getItem("solari-seen") === "1";
+
+function showUI() {
+  ["#wordmark", "#bar"].forEach((s, i) => setTimeout(() => $(s).classList.add("in"), i * 260));
+  setTimeout(() => $("#hint").classList.add("in"), 700);
+}
+function finishIntro() {
+  started = true;
+  lastMove = performance.now();
+  sessionStorage.setItem("solari-seen", "1");
+  skip.style.opacity = "0";
+  setTimeout(() => skip.remove(), 600);
+  armAutoSweep(touchOnly ? 2600 : 4200);
+}
+function jumpToEnd() {
+  curtain.style.transition = "opacity .5s";
+  curtain.style.opacity = "0";
+  wrap.style.opacity = "1";
+  wrap.style.transform = "none";
+  setTimeout(() => curtain.remove(), 520);
+  showUI();
+  finishIntro();
+}
+function playIntro() {
+  const r = wrap.getBoundingClientRect();
+  const dx = innerWidth / 2 - (r.left + r.width / 2);
+  const dy = innerHeight / 2 - (r.top + r.height / 2);
+  const big = Math.max(Math.min(innerWidth, innerHeight) * 0.42, r.width * 1.35) / r.width;
+
+  wrap.animate([
+    { transform: `translate(${dx}px,${dy}px) scale(${big * 0.82})`, opacity: 0 },
+    { transform: `translate(${dx}px,${dy}px) scale(${big})`, opacity: 1 }
+  ], { duration: 2400, easing: "cubic-bezier(.33,.7,.3,1)", fill: "forwards" });
+
+  setTimeout(() => {
+    wrap.animate([
+      { transform: `translate(${dx}px,${dy}px) scale(${big})` },
+      { transform: `translate(${dx * 0.42}px,${dy * 0.68}px) scale(${big * 0.62})`, offset: .58 },
+      { transform: "translate(0,0) scale(1)" }
+    ], { duration: 1750, easing: "cubic-bezier(.6,.02,.24,1)", fill: "forwards" });
+  }, 2450);
+
+  setTimeout(() => {
+    curtain.style.transition = "opacity 1.9s cubic-bezier(.4,0,.2,1)";
+    curtain.style.opacity = "0";
+  }, 3500);
+  setTimeout(() => { curtain.remove(); showUI(); }, 4900);
+  setTimeout(finishIntro, 5600);
+}
+skip.addEventListener("click", () => {
+  wrap.getAnimations().forEach(a => a.finish());
+  jumpToEnd();
+});
+
+/* ---------------- language ---------------- */
+function waHref(extra) {
+  return "https://wa.me/" + SOLARI.whatsapp + "?text=" + encodeURIComponent(extra || T().waGreeting);
+}
+function applyLang() {
+  const c = T();
+  document.documentElement.lang = (lang === "pt") ? "pt-BR" : "en";
+  $("#hintText").textContent = c.hint;
+  $("#openSheet").textContent = c.getInTouch;
+  $("#sheetTitle").textContent = c.sheetTitle;
+  $("#sheetSub").textContent = c.sheetSub;
+  $("#sendBtn").textContent = c.send;
+  $("#fullsite").textContent = c.fullsite;
+  if (skip.isConnected) skip.textContent = c.skip;
+  $("#l-name").textContent = c.name;
+  $("#l-email").textContent = c.email;
+  $("#l-phone").textContent = c.phone;
+  $("#l-msg").textContent = c.message;
+  $("#orwa").innerHTML = c.orwaPre + '<a href="' + waHref() + '" target="_blank" rel="noopener">' + c.orwa + "</a>";
+  $("#waLink").href = waHref();
+  document.querySelectorAll("#lang span").forEach(s => s.classList.toggle("on", s.dataset.lang === lang));
+  renderMessage();
+  mx.clearRect(0, 0, W, H);
+  phase = "idle";
+  if (started) armAutoSweep(touchOnly ? 2200 : 2600);
+}
+function setLang(l) {
+  if (l === lang) return;
+  lang = l;
+  localStorage.setItem("solari-lang", l);
+  applyLang();
+}
+document.querySelectorAll("#lang span").forEach(s => {
+  s.addEventListener("click", () => setLang(s.dataset.lang));
+  s.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setLang(s.dataset.lang); } });
+});
+function hideHint() { const h = $("#hint"); if (h && !h.classList.contains("gone")) h.classList.add("gone"); }
+
+/* ---------------- contact sheet ---------------- */
+const sheet = $("#sheet"), form = $("#sheetForm"), status = $("#sheetStatus");
+let lastFocus = null;
+function openSheet() {
+  lastFocus = document.activeElement;
+  sheet.hidden = false;
+  requestAnimationFrame(() => sheet.classList.add("open"));
+  setTimeout(() => $("#s-name").focus(), 380);
+}
+function closeSheet() {
+  sheet.classList.remove("open");
+  setTimeout(() => { sheet.hidden = true; }, 460);
+  if (lastFocus) lastFocus.focus();
+}
+$("#openSheet").addEventListener("click", openSheet);
+$("#sheetClose").addEventListener("click", closeSheet);
+sheet.addEventListener("click", e => { if (e.target === sheet) closeSheet(); });
+addEventListener("keydown", e => {
+  if (e.key === "Escape" && sheet.classList.contains("open")) closeSheet();
+  if (e.key === "Tab" && sheet.classList.contains("open")) {
+    const f = Array.from(sheet.querySelectorAll("button,input,textarea,a[href]")).filter(el => el.offsetParent !== null);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
+});
+
+const keySet = SOLARI.accessKey && SOLARI.accessKey.indexOf("REPLACE_WITH") === -1;
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  status.className = "";
+  let ok = true;
+  form.querySelectorAll("[required]").forEach(el => {
+    const good = el.checkValidity() && el.value.trim() !== "";
+    el.closest(".f").classList.toggle("bad", !good);
+    if (!good) { if (ok) el.focus(); ok = false; }
+  });
+  if (!ok) { status.className = "no"; status.textContent = T().bad; return; }
+  if (form.botcheck.value) return;
+
+  const fd = new FormData(form);
+  const summary = [T().sheetTitle, "Name: " + fd.get("name"), "Email: " + fd.get("email"),
+                   "Phone: " + fd.get("phone"), "Message: " + fd.get("message")].join("\n");
+  if (!keySet) {
+    window.open(waHref(summary), "_blank", "noopener");
+    status.className = "ok"; status.textContent = T().waFallback;
+    return;
+  }
+  const btn = $("#sendBtn"); btn.disabled = true; btn.textContent = T().sending;
+  try {
+    fd.append("access_key", SOLARI.accessKey);
+    fd.append("subject", "Landing page enquiry — solaridubai.com");
+    fd.append("from_name", "Solari Landing Page");
+    const res = await fetch(SOLARI.endpoint, { method: "POST", headers: { Accept: "application/json" }, body: fd });
+    const data = await res.json();
+    if (!data.success) throw new Error("failed");
+    form.reset();
+    status.className = "ok"; status.textContent = T().ok;
+  } catch (err) {
+    status.className = "no"; status.textContent = T().fail;
+  } finally {
+    btn.disabled = false; btn.textContent = T().send;
+  }
+});
+form.querySelectorAll("input,textarea").forEach(el =>
+  el.addEventListener("input", () => el.closest(".f").classList.remove("bad")));
+
+/* ---------------- boot ---------------- */
+addEventListener("resize", resize, { passive: true });
+resize();
+applyLang();
+requestAnimationFrame(loop);
+
+(async () => {
+  try {
+    await document.fonts.load("700 44px 'Aref Ruqaa'");
+    await document.fonts.load("400 30px 'Aref Ruqaa'");
+    await document.fonts.ready;
+    renderMessage();
+  } catch (e) {}
+  if (reduced || seen) jumpToEnd(); else playIntro();
+})();
+})();
+</script>
+</body>
+</html>
